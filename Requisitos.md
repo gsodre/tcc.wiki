@@ -7,6 +7,8 @@ Reunião para levantamento das utilidades do sistemas.
 * Possibilitar postagens;
 * Possibilitar agendamento de postagens;
 * Possibilitar o controle de agendamentos;
+* Possibilitar a edição de postagens agendadas;
+* Possibilitar a exclusão de postagens agendadas;
 * Possibilitar emissão de relatórios;
 *
 
