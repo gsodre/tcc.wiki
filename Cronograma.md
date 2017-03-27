@@ -2,7 +2,7 @@
 
 | #                                        | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| Definir da proposta                      | ✔   |     |     |     |     |     |     |     |     |     |
+| Definir da proposta                      | ✔  |     |     |     |     |     |     |     |     |     |
 | Levantar as necessidades do cliente      |     |     |     |     |     |     |     |     |     |     |
 | Estudar a linguagem de programação       |     |     |     |     |     |     |     |     |     |     |
 | Estudar o framework                      |     |     |     |     |     |     |     |     |     |     |
