@@ -4,6 +4,12 @@ Reunião para levantamento das utilidades do sistemas.
 ## Requisitos Funcionais
 * Cadastrar usuário;
 * Fazer login;
+* Possibilitar postagens;
+* Possibilitar agendamento de postagens;
+* Possibilitar o controle de agendamentos;
+* Possibilitar criação de relatórios;
+* Possibilitar criação de gráficos em relatórios;
+
 * Encurtador de URL;
 *
 
