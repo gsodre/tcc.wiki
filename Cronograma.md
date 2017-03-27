@@ -17,5 +17,5 @@
 
 #### Legenda:
 * ✔ - Realizado
-* Em andamento
+* ○ - Em andamento
 * ⚠ - Atrasado
