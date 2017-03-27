@@ -11,3 +11,6 @@
 #### Trabalho de Conclusão de Curso
 ***
 ## Projeto
+* [Proposta](https://github.com/gsodre/tcc/wiki/Proposta)
+* [Requisitos](https://github.com/gsodre/tcc/wiki/Requisitos)
+* [Cronograma](https://github.com/gsodre/tcc/wiki/Cronograma)
