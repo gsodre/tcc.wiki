@@ -9,8 +9,6 @@ Reunião para levantamento das utilidades do sistemas.
 * Possibilitar o controle de agendamentos;
 * Possibilitar criação de relatórios;
 * Possibilitar criação de gráficos em relatórios;
-
-* Encurtador de URL;
 *
 
 ## Requisitos Não Funcionais
