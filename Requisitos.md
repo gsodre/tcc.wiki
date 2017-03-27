@@ -7,8 +7,7 @@ Reunião para levantamento das utilidades do sistemas.
 * Possibilitar postagens;
 * Possibilitar agendamento de postagens;
 * Possibilitar o controle de agendamentos;
-* Possibilitar criação de relatórios;
-* Possibilitar criação de gráficos em relatórios;
+* Possibilitar emissão de relatórios;
 *
 
 ## Requisitos Não Funcionais
