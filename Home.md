@@ -8,7 +8,7 @@
 ***
 
 ## Título
-#### Trabalho de Conclusão de Curso
+#### Gerenciador de Mídias Sociais
 ***
 ## Projeto
 * [Proposta](https://github.com/gsodre/tcc/wiki/Proposta)
