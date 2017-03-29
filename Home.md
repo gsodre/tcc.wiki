@@ -4,7 +4,7 @@
 ***
 
 ## Orientador Informal
-#### Prof. Carlos Vinícius Rasch Alves 
+#### Prof. Esp. Carlos Vinícius Rasch Alves
 ***
 
 ## Título
