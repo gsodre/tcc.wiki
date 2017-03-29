@@ -10,7 +10,75 @@
 ## Título
 #### Gerenciador de Mídias Sociais
 ***
-## Projeto
-* [Proposta](https://github.com/gsodre/tcc/wiki/Proposta)
-* [Requisitos](https://github.com/gsodre/tcc/wiki/Requisitos)
-* [Cronograma](https://github.com/gsodre/tcc/wiki/Cronograma)
+***
+
+# Projeto
+***
+***
+
+# Proposta
+
+## Motivação
+Notando a necessidade de uma ferramenta eficaz para gerir várias redes de mídia social em uma agência de comunicação, constatou-se que não há no mercado produto que atenda todos os requisitos analisados em uma plataforma única, de baixo ou sem custo. Optou-se por desenvolver uma aplicação para facilitar o acesso a tais informações de forma fácil e organizada.
+
+## Objetivos Gerais
+Desenvolver um gerenciador de contas de mídias sociais que permita postar, acompanhar e analisar seus resultados, assim como agendar futuros posts, podendo gerar relatórios com gráficos para mensuração do engajamento, alcance, envolvimento e etc.
+
+## Objetivos Específicos
+* Levantar as necessidades do cliente;
+* Aprofundar conhecimentos da linguagem de programação PHP;
+* Estudar o Framework Laravel;
+* Estudar o Framework Bootstrap;
+* Estudar a Graph API (facebook);
+* Modelar Banco de Dados;
+* Desenvolver Front-end;
+* Desenvolver Back-end;
+* Testar sistema.
+
+***
+
+# Requisitos
+
+## Técnica Utilizada
+Reunião para levantamento das utilidades do sistemas.
+
+## Requisitos Funcionais
+* Cadastrar usuário;
+* Fazer login;
+* Possibilitar postagens;
+* Possibilitar agendamento de postagens;
+* Possibilitar o controle de agendamentos;
+* Possibilitar a edição de postagens agendadas;
+* Possibilitar a exclusão de postagens agendadas;
+* Possibilitar emissão de relatórios;
+
+
+## Requisitos Não Funcionais
+* O sistema deve rodar na web;
+* O sistema deve ser responsivo;
+* O sistema deve oferecer relatórios por período;
+
+***
+
+# Cronograma
+
+
+| #                                        | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
+|------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+| Definir da proposta                      | ✔  |     |     |     |     |     |     |     |     |     |
+| Levantar as necessidades do cliente      | ○   | ○   |     |     |     |     |     |     |     |     |
+| Estudar a linguagem de programação       | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Estudar o framework Laravel              | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Estudar o framework Bootstrap            | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Estudar a Graph API (facebook)           | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Modelar DB                               |     | ○   | ○   |     |     |     |     |     |     |     |
+| Desenvolver Front-end                    |     | ○   | ○   | ○   |     |     |     |     |     |     |
+| Desenvolver Back-end                     |     | ○   | ○   | ○   |     |     |     |     |     |     |
+| Escrever relatório final                 |     |     | ○   | ○   |     |     |     |     |     |     |
+| Escrever Artigo                          |     |     |     |     |     |     |     | ○   | ○   |     |
+| Testes                                   |     |     | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+
+#### Legenda:
+* ✔ - Realizado
+* ○ - Em andamento
+* ⚠ - Atrasado
