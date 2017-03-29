@@ -5,13 +5,12 @@ Notando a necessidade de uma ferramenta eficaz para gerir várias redes de mídi
 Desenvolver um gerenciador de contas de mídias sociais que permita postar, acompanhar e analisar seus resultados, assim como agendar futuros posts, podendo gerar relatórios com gráficos para mensuração do engajamento, alcance, envolvimento e etc.
 
 ## Objetivos Específicos
-* Definir a proposta;
 * Levantar as necessidades do cliente;
 * Aprofundar conhecimentos da linguagem de programação PHP;
 * Estudar o Framework Laravel;
 * Estudar o Framework Bootstrap;
 * Estudar a Graph API (facebook);
-* Modelar DB;
+* Modelar Banco de Dados;
 * Desenvolver Front-end;
 * Desenvolver Back-end;
-* Testes.
+* Testar sistema.
