@@ -50,13 +50,13 @@ Reunião para levantamento das utilidades do sistemas.
 * Possibilitar o controle de agendamentos;
 * Possibilitar a edição de postagens agendadas;
 * Possibilitar a exclusão de postagens agendadas;
-* Possibilitar emissão de relatórios;
+* Possibilitar emissão de relatórios.
 
 
 ## Requisitos Não Funcionais
 * O sistema deve rodar na web;
 * O sistema deve ser responsivo;
-* O sistema deve oferecer relatórios por período;
+* O sistema deve oferecer relatórios por período.
 
 ***
 
@@ -67,16 +67,16 @@ Reunião para levantamento das utilidades do sistemas.
 |------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 | Definir da proposta                      | ✔  |     |     |     |     |     |     |     |     |     |
 | Levantar as necessidades do cliente      | ○   | ○   |     |     |     |     |     |     |     |     |
-| Estudar a linguagem de programação       | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Aprofundar conhecimento da linguagem de programação PHP   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
 | Estudar o framework Laravel              | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
 | Estudar o framework Bootstrap            | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
-| Estudar a Graph API (facebook)           | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
-| Modelar DB                               |     | ○   | ○   |     |     |     |     |     |     |     |
+| Estudar a Graph API (Facebook)           | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Modelar Banco de Dados                   |     | ○   | ○   |     |     |     |     |     |     |     |
 | Desenvolver Front-end                    |     | ○   | ○   | ○   |     |     |     |     |     |     |
 | Desenvolver Back-end                     |     | ○   | ○   | ○   |     |     |     |     |     |     |
 | Escrever relatório final                 |     |     | ○   | ○   |     |     |     |     |     |     |
-| Escrever Artigo                          |     |     |     |     |     |     |     | ○   | ○   |     |
-| Testes                                   |     |     | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Escrever artigo                          |     |     |     |     |     |     |     | ○   | ○   |     |
+| Testar sistema                           |     |     | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
 
 #### Legenda:
 * ✔ - Realizado
