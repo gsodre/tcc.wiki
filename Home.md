@@ -29,7 +29,7 @@ Desenvolver um gerenciador de contas de mídias sociais que permita postar, acom
 * Aprofundar conhecimentos da linguagem de programação PHP;
 * Estudar o Framework Laravel;
 * Estudar o Framework Bootstrap;
-* Estudar a Graph API (facebook);
+* Estudar a Graph API (Facebook);
 * Modelar Banco de Dados;
 * Desenvolver Front-end;
 * Desenvolver Back-end;
