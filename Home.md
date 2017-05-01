@@ -22,17 +22,18 @@
 Notando a necessidade de uma ferramenta eficaz para gerir várias redes de mídia social em uma agência de comunicação, constatou-se que não há no mercado produto que atenda todos os requisitos analisados em uma plataforma única, de baixo custo ou até mesmo sem custo algum. Optou-se por desenvolver uma aplicação para facilitar o acesso a tais informações de forma simples e organizada.
 
 ## Objetivos Gerais
-Desenvolver um gerenciador de contas de mídias sociais que permita postar, acompanhar e analisar seus resultados, assim como agendar futuros posts, podendo gerar relatórios com gráficos para mensuração do engajamento, alcance, envolvimento e etc.
+Desenvolver um gerenciador de contas de mídias sociais que permita postar, acompanhar e analisar seus resultados, assim como agendar futuros _posts_, podendo gerar relatórios com gráficos para mensuração do engajamento, alcance, envolvimento e etc.
 
 ## Objetivos Específicos
+Para o resultado pleno do projeto, será necessário atentar aos seguintes objetivos: 
 * Levantar as necessidades do cliente;
 * Aprofundar conhecimentos da linguagem de programação PHP;
-* Estudar o Framework Laravel;
-* Estudar o Framework Bootstrap;
+* Estudar o _Framework _Laravel;
+* Estudar o _Framework _Bootstrap;
 * Estudar a Graph API (Facebook);
 * Modelar Banco de Dados;
-* Desenvolver Front-end;
-* Desenvolver Back-end;
+* Desenvolver _Front-end_;
+* Desenvolver _Back-end_;
 * Testar sistema.
 
 ***
@@ -44,7 +45,7 @@ Reunião para levantamento das utilidades do sistemas.
 
 ## Requisitos Funcionais
 * Cadastrar usuário;
-* Fazer login;
+* Fazer _login_;
 * Possibilitar postagens;
 * Possibilitar agendamento de postagens;
 * Possibilitar o controle de agendamentos;
@@ -54,7 +55,7 @@ Reunião para levantamento das utilidades do sistemas.
 
 
 ## Requisitos Não Funcionais
-* O sistema deve rodar na web;
+* O sistema deve rodar na _web_;
 * O sistema deve ser responsivo;
 * O sistema deve oferecer relatórios por período.
 
@@ -66,14 +67,14 @@ Reunião para levantamento das utilidades do sistemas.
 | #                                        | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 | Definir da proposta                      | ✔  |     |     |     |     |     |     |     |     |     |
-| Levantar as necessidades do cliente      | ○   | ○   |     |     |     |     |     |     |     |     |
+| Levantar as necessidades do cliente      | ✔  | ✔   |     |     |     |     |     |     |     |     |
 | Aprofundar conhecimento da linguagem de programação PHP   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
-| Estudar o framework Laravel              | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
-| Estudar o framework Bootstrap            | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
-| Estudar a Graph API (Facebook)           | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
-| Modelar Banco de Dados                   |     | ○   | ○   |     |     |     |     |     |     |     |
-| Desenvolver Front-end                    |     | ○   | ○   | ○   |     |     |     |     |     |     |
-| Desenvolver Back-end                     |     | ○   | ○   | ○   |     |     |     |     |     |     |
+| Estudar o _framework _Laravel            | ✔   | ✔   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Estudar o _framework _Bootstrap          | ✔   | ✔   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Estudar a Graph API (Facebook)           | ✔   | ✔   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Modelar Banco de Dados                   |     | ✔   | ✔   |     |     |     |     |     |     |     |
+| Desenvolver _Front-end_                  |     | ○   | ○   | ○   |     |     |     |     |     |     |
+| Desenvolver _Back-end_                   |     | ○   | ○   | ○   |     |     |     |     |     |     |
 | Escrever relatório final                 |     |     | ○   | ○   |     |     |     |     |     |     |
 | Escrever artigo                          |     |     |     |     |     |     |     | ○   | ○   |     |
 | Testar sistema                           |     |     | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
