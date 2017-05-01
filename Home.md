@@ -28,8 +28,8 @@ Desenvolver um gerenciador de contas de mídias sociais que permita postar, acom
 Para o resultado pleno do projeto, será necessário atentar aos seguintes objetivos: 
 * Levantar as necessidades do cliente;
 * Aprofundar conhecimentos da linguagem de programação PHP;
-* Estudar o _Framework _Laravel;
-* Estudar o _Framework _Bootstrap;
+* Estudar o _Framework_ Laravel;
+* Estudar o _Framework_ Bootstrap;
 * Estudar a Graph API (Facebook);
 * Modelar Banco de Dados;
 * Desenvolver _Front-end_;
@@ -68,9 +68,9 @@ Reunião para levantamento das utilidades do sistemas.
 |------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 | Definir da proposta                      | ✔  |     |     |     |     |     |     |     |     |     |
 | Levantar as necessidades do cliente      | ✔  | ✔   |     |     |     |     |     |     |     |     |
-| Aprofundar conhecimento da linguagem de programação PHP   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
-| Estudar o _framework _Laravel            | ✔   | ✔   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
-| Estudar o _framework _Bootstrap          | ✔   | ✔   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Aprofundar conhecimento da linguagem de programação PHP   | ✔   | ✔   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Estudar o _framework_ Laravel            | ✔   | ✔   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Estudar o _framework_ Bootstrap          | ✔   | ✔   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
 | Estudar a Graph API (Facebook)           | ✔   | ✔   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
 | Modelar Banco de Dados                   |     | ✔   | ✔   |     |     |     |     |     |     |     |
 | Desenvolver _Front-end_                  |     | ○   | ○   | ○   |     |     |     |     |     |     |
