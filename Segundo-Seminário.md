@@ -14,7 +14,7 @@
 
 ## Considerações da Banca
 
-| Professor | Sugestões                                           | Medidas                                          |
+| Professor | Sugestões                                           | Ações                                            |
 |-----------|-----------------------------------------------------|--------------------------------------------------|
 | Edécio    | Focar nos relatórios/gráficos gerenciais            |                                                          |
 | Edécio    | Retorno financeiro?                                 | Venda de planos de uso.                                  |
@@ -23,3 +23,8 @@
 | Luzzardi  | Descrever melhor os conceitos (não poupar palavras) |                                                          |
 | Luzzardi  | Itálico para palavras em inglês                     | Feito.                                                   |
 | Gladimir  | Os relatórios serão obtidos de forma automática?    | Sim, a API tem um módulo voltado à esse tipo de retorno. |
+***
+
+## Diagrama ER
+![Diagrama ER](https://uploaddeimagens.com.br/images/000/912/541/original/test.jpg?1494300311)
+***
