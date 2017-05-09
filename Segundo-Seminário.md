@@ -13,7 +13,6 @@
 ***
 
 ## Considerações da Banca
-
 | Professor | Sugestões                                           | Ações                                            |
 |-----------|-----------------------------------------------------|--------------------------------------------------|
 | Edécio    | Focar nos relatórios/gráficos gerenciais            |                                                          |
@@ -28,3 +27,36 @@
 ## Diagrama ER
 ![Diagrama ER](https://uploaddeimagens.com.br/images/000/912/541/original/test.jpg?1494300311)
 ***
+
+## Linguagens e tecnologias do projeto
+Será contemplado neste projeto os seguintes pontos:
+* Laravel;
+* Bootstrap;
+* PHP;
+* HTML;
+* CSS;
+* Javascript;
+* MySQL;
+* Graph API.
+***
+
+## Cronograma
+| #                                        | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
+|------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+| Definir da proposta                      | ✔  |     |     |     |     |     |     |     |     |     |
+| Levantar as necessidades do cliente      | ✔  | ✔   |     |     |     |     |     |     |     |     |
+| Aprofundar conhecimento da linguagem de programação PHP   | ✔   | ✔   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Estudar o _framework_ Laravel            | ✔   | ✔   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Estudar o _framework_ Bootstrap          | ✔   | ✔   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Estudar a Graph API (Facebook)           | ✔   | ✔   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+| Modelar Banco de Dados                   |     | ⚠   | ⚠   |     |     |     |     |     |     |     |
+| Desenvolver _Front-end_                  |     | ○   | ○   | ○   |     |     |     |     |     |     |
+| Desenvolver _Back-end_                   |     | ○   | ○   | ○   |     |     |     |     |     |     |
+| Escrever relatório final                 |     |     | ○   | ○   |     |     |     |     |     |     |
+| Escrever artigo                          |     |     |     |     |     |     |     | ○   | ○   |     |
+| Testar sistema                           |     |     | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
+
+#### Legenda:
+* ✔ - Realizado
+* ○ - Em andamento
+* ⚠ - Atrasado
