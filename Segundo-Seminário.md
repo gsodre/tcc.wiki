@@ -25,7 +25,7 @@
 ***
 
 ## Diagrama ER
-
+![Diagrama-ER](https://uploaddeimagens.com.br/images/000/916/258/original/ER.png?1494620464)
 ***
 
 ## Linguagens e tecnologias do projeto
@@ -49,7 +49,7 @@ Será contemplado neste projeto os seguintes pontos:
 | Estudar o _framework_ Laravel            | ✔   | ✔   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
 | Estudar o _framework_ Bootstrap          | ✔   | ✔   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
 | Estudar a Graph API (Facebook)           | ✔   | ✔   | ○   | ○   | ○   | ○   | ○   | ○   | ○   |     |
-| Modelar Banco de Dados                   |     | ⚠   | ⚠   |     |     |     |     |     |     |     |
+| Modelar Banco de Dados                   |     | ✔   | ✔   |     |     |     |     |     |     |     |
 | Desenvolver _Front-end_                  |     | ○   | ○   | ○   |     |     |     |     |     |     |
 | Desenvolver _Back-end_                   |     | ○   | ○   | ○   |     |     |     |     |     |     |
 | Escrever relatório final                 |     |     | ○   | ○   |     |     |     |     |     |     |
