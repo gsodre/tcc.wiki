@@ -15,8 +15,9 @@
 ## Considerações da Banca
 | Professor | Sugestões                                           | Ações                                            |
 |-----------|-----------------------------------------------------|--------------------------------------------------|
-| Edécio    | Focar nos relatórios/gráficos gerenciais            |                                                          |
-| Edécio    | Retorno financeiro?                                 | Em análise à possibilidade de venda de planos de uso.                                  |
+| Edécio    | Focar nos relatórios/gráficos gerenciais            | Consideração observada na estruturação do sistema.
+|
+| Edécio    | Retorno financeiro?                                 | Sob análise à possibilidade de venda de planos de uso.                                  |
 | Luzzardi  | Introdução nos objetivos específicos                | Corrigido.                                                   |
 | Luzzardi  | Falar de Sistemas Responsivos                       | Estudo em andamento para escrita do relatório e artigo final.                                                         |
 | Luzzardi  | Descrever melhor os conceitos (não poupar palavras) | Sendo observado para escrita do relatório e artigo final                                                         |
