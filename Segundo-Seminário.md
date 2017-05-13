@@ -25,7 +25,7 @@
 ***
 
 ## Diagrama ER
-![Diagrama-ER](https://uploaddeimagens.com.br/images/000/916/258/original/ER.png?1494620464)
+![Diagrama-ER](https://uploaddeimagens.com.br/images/000/916/700/original/ER2.png?1494687444)
 ***
 
 ## Linguagens e tecnologias do projeto
