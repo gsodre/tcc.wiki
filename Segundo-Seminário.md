@@ -16,12 +16,12 @@
 | Professor | Sugestões                                           | Ações                                            |
 |-----------|-----------------------------------------------------|--------------------------------------------------|
 | Edécio    | Focar nos relatórios/gráficos gerenciais            |                                                          |
-| Edécio    | Retorno financeiro?                                 | Venda de planos de uso.                                  |
-| Luzzardi  | Introdução nos objetivos específicos                | Feito.                                                   |
-| Luzzardi  | Falar de Sistemas Responsivos                       |                                                          |
-| Luzzardi  | Descrever melhor os conceitos (não poupar palavras) |                                                          |
-| Luzzardi  | Itálico para palavras em inglês                     | Feito.                                                   |
-| Gladimir  | Os relatórios serão obtidos de forma automática?    | Sim, a API tem um módulo voltado à esse tipo de retorno. |
+| Edécio    | Retorno financeiro?                                 | Em análise à possibilidade de venda de planos de uso.                                  |
+| Luzzardi  | Introdução nos objetivos específicos                | Corrigido.                                                   |
+| Luzzardi  | Falar de Sistemas Responsivos                       | Estudo em andamento para escrita do relatório e artigo final.                                                         |
+| Luzzardi  | Descrever melhor os conceitos (não poupar palavras) | Sendo observado para escrita do relatório e artigo final                                                         |
+| Luzzardi  | Itálico para palavras em inglês                     | Corrigido.                                                   |
+| Gladimir  | Os relatórios serão obtidos de forma automática?    | Em análise feita, a API tem um módulo voltado à esse tipo de retorno. |
 ***
 
 ## Diagrama ER
